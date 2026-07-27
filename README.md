@@ -10,9 +10,21 @@
 
 ## 📸 Screenshots
 
-| Login Screen | Katalog Screen | Keranjang Screen |
-|:---:|:---:|:---:|
-| ![Login](assets/screenshots/login.png) | ![Katalog](assets/screenshots/katalog.png) | ![Keranjang](assets/screenshots/keranjang.png) |
+
+# Login Screen 
+
+<img width="720" height="1600" alt="login" src="https://github.com/user-attachments/assets/a1ed9fa4-75cd-4f3e-adf6-95075d42ad4e" />
+
+
+# Katalog Screen 
+
+<img width="720" height="1600" alt="katalog" src="https://github.com/user-attachments/assets/51d50b0c-0822-437f-b893-846e71002abc" />
+
+
+# Keranjang Screen 
+
+<img width="720" height="1600" alt="keranjang" src="https://github.com/user-attachments/assets/e7dee0dc-f9b1-49e2-b9f6-7f46f9fab85e" />
+
 
 ---
 
@@ -83,18 +95,19 @@ Scan QR Code dengan Expo Go di HP.
 
 ## 📦 Download APK
 
-[Download APK terbaru](LINK_APK_GITHUB_RELEASE_ATAU_DRIVE)
+[Link Download]
 
 ---
 
 ## 🌐 Expo Snack
 
-[Buka di Expo Snack](LINK_EXPO_SNACK)
+[Buka di Expo Snack]
 
 ---
 
 ## 👤 Developer
 
-**Nama Lengkap** | NIM | Kelas
-Universitas Prima Indonesia — Prodi Sistem Informasi
-Mata Kuliah: Pemrograman Mobile (TI-MOBILE-01)
+**Chelsia Magdalena Br.Hutabarat** | 243303621229 | 4 Pagi A
+
+- Universitas Prima Indonesia — Prodi Sistem Informasi
+- Mata Kuliah: Pemrograman Mobile 
