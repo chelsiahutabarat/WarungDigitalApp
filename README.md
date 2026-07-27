@@ -4,7 +4,7 @@
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 ![AsyncStorage](https://img.shields.io/badge/AsyncStorage-Local_Persistence-00b894)
 
-> WarungDigitalApp adalah aplikasi kasir & katalog produk untuk UMKM warung. Pemilik warung bisa mengelola katalog produk lengkap dengan foto, menerima pesanan lewat keranjang belanja, dan melihat riwayat transaksi — semua tersimpan secara lokal di perangkat.
+> WarungGo adalah aplikasi kasir & katalog produk untuk UMKM warung. Pemilik warung bisa mengelola katalog produk lengkap dengan foto, menerima pesanan lewat keranjang belanja, dan melihat riwayat transaksi — semua tersimpan secara lokal di perangkat.
 
 ---
 
@@ -101,7 +101,7 @@ Scan QR Code dengan Expo Go di HP.
 
 ## 🌐 Expo Snack
 
-[Buka di Expo Snack]
+[Buka di Expo Snack](https://snack.expo.dev/@chelsiaelisa/warunggo)
 
 ---
 
