@@ -95,7 +95,7 @@ Scan QR Code dengan Expo Go di HP.
 
 ## 📦 Download APK
 
-[Link Download]
+[Link Download](https://expo.dev/artifacts/eas/hLoSTOqZBZx2u4raMZPsrIknQyKF7Y15YRhX3rldvV8.apk)
 
 ---
 
